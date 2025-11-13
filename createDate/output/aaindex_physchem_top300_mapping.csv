@@ -1,0 +1,301 @@
+prop,prop_num,property_id,description,summary_col
+prop_58,58,CIDH920105,"Normalized average hydrophobicity scales (Cid et al., 1992)",57
+prop_12,12,BROC820101,"Retention coefficient in TFA (Browne et al., 1982)",11
+prop_46,46,CHOP780209,"Normalized frequency of C-terminal beta-sheet (Chou-Fasman, 1978b)",45
+prop_16,16,BUNA790101,"alpha-NH chemical shifts (Bundi-Wuthrich, 1979)",15
+prop_294,294,QIAN880137,"Weights for coil at the window position of 4 (Qian-Sejnowski, 1988)",293
+prop_124,124,ISOY800106,"Normalized relative frequency of helix end (Isogai et al., 1980)",123
+prop_386,386,WERD780103,"Free energy change of alpha(Ri) to alpha(Rh) (Wertz-Scheraga, 1978)",385
+prop_57,57,CIDH920104,"Normalized hydrophobicity scales for alpha/beta-proteins (Cid et al., 1992)",56
+prop_287,287,QIAN880130,"Weights for coil at the window position of -3 (Qian-Sejnowski, 1988)",286
+prop_195,195,NAKH900107,"AA composition of mt-proteins from fungi and plant (Nakashima et al., 1990)",194
+prop_101,101,GEIM800105,"Beta-strand indices (Geisow-Roberts, 1980)",100
+prop_374,374,TANS770109,"Normalized frequency of coil (Tanaka-Scheraga, 1977)",373
+prop_78,78,FAUJ880101,"Graph shape index (Fauchere et al., 1988)",77
+prop_372,372,TANS770107,"Normalized frequency of left-handed helix (Tanaka-Scheraga, 1977)",371
+prop_73,73,FASG760102,"Melting point (Fasman, 1976)",72
+prop_39,39,CHOP780202,"Normalized frequency of beta-sheet (Chou-Fasman, 1978b)",38
+prop_61,61,CRAJ730102,"Normalized frequency of beta-sheet (Crawford et al., 1973)",60
+prop_116,116,HUTJ700101,"Heat capacity (Hutchens, 1970)",115
+prop_176,176,MAXF760106,"Normalized frequency of alpha region (Maxfield-Scheraga, 1976)",175
+prop_205,205,NAKH920104,"AA composition of EXT2 of single-spanning proteins (Nakashima-Nishikawa,",204
+prop_305,305,RACS820106,"Average relative fractional occurrence in ER(i) (Rackovsky-Scheraga, 1982)",304
+prop_226,226,PALJ810104,"Normalized frequency of beta-sheet from CF (Palau et al., 1981)",225
+prop_359,359,SNEP660101,"Principal component I (Sneath, 1966)",358
+prop_406,406,AURR980104,"Normalized positional residue frequency at helix termini N'(Aurora-Rose,",405
+prop_106,106,GEIM800110,"Aperiodic indices for beta-proteins (Geisow-Roberts, 1980)",105
+prop_166,166,LEWP710101,"Frequency of occurrence in beta-bends (Lewis et al., 1971)",165
+prop_296,296,QIAN880139,"Weights for coil at the window position of 6 (Qian-Sejnowski, 1988)",295
+prop_142,142,KARP850101,"Flexibility parameter for no rigid neighbors (Karplus-Schulz, 1985)",141
+prop_1,1,ANDN920101,"alpha-CH chemical shifts (Andersen et al., 1992)",0
+prop_394,394,YUTK870102,"Unfolding Gibbs energy in water, pH9.0 (Yutani et al., 1987)",393
+prop_219,219,OOBM850102,"Optimized propensity to form reverse turn (Oobatake et al., 1985)",218
+prop_99,99,GEIM800103,"Alpha-helix indices for beta-proteins (Geisow-Roberts, 1980)",98
+prop_54,54,CIDH920101,"Normalized hydrophobicity scales for alpha-proteins (Cid et al., 1992)",53
+prop_313,313,RACS820114,"Value of theta(i-1) (Rackovsky-Scheraga, 1982)",312
+prop_304,304,RACS820105,"Average relative fractional occurrence in E0(i) (Rackovsky-Scheraga, 1982)",303
+prop_367,367,TANS770102,"Normalized frequency of isolated helix (Tanaka-Scheraga, 1977)",366
+prop_79,79,FAUJ880102,"Smoothed upsilon steric parameter (Fauchere et al., 1988)",78
+prop_432,432,MUNV940104,"Free energy in beta-strand region (Munoz-Serrano, 1994)",431
+prop_465,465,FUKS010105,Interior composition of amino acids in intracellular proteins of thermophiles,464
+prop_550,550,KARS160119,Weighted maximum eigenvalue based on the atomic numbers,549
+prop_59,59,COHE430101,"Partial specific volume (Cohn-Edsall, 1943)",58
+prop_85,85,FAUJ880108,"Localized electrical effect (Fauchere et al., 1988)",84
+prop_434,434,WIMW960101,Free energies of transfer of AcWl-X-LL peptides from bilayer interface to,433
+prop_362,362,SNEP660104,"Principal component IV (Sneath, 1966)",361
+prop_250,250,PRAM820102,"Slope in regression analysis x 1.0E1 (Prabhakaran-Ponnuswamy, 1982)",249
+prop_295,295,QIAN880138,"Weights for coil at the window position of 5 (Qian-Sejnowski, 1988)",294
+prop_25,25,CHAM830102,A parameter defined from the residuals obtained from the best correlation of,24
+prop_335,335,RICJ880114,"Relative preference value at C1 (Richardson-Richardson, 1988)",334
+prop_3,3,ARGP820102,"Signal sequence helical potential (Argos et al., 1982)",2
+prop_204,204,NAKH920103,"AA composition of EXT of single-spanning proteins (Nakashima-Nishikawa, 1992)",203
+prop_371,371,TANS770106,"Normalized frequency of chain reversal D (Tanaka-Scheraga, 1977)",370
+prop_395,395,YUTK870103,"Activation Gibbs energy of unfolding, pH7.0 (Yutani et al., 1987)",394
+prop_236,236,PALJ810114,"Normalized frequency of turn in all-beta class (Palau et al., 1981)",235
+prop_378,378,VASM830103,"Relative population of conformational state E (Vasquez et al., 1983)",377
+prop_349,349,ROBB760111,"Information measure for C-terminal turn (Robson-Suzuki, 1976)",348
+prop_338,338,RICJ880117,"Relative preference value at C"" (Richardson-Richardson, 1988)",337
+prop_41,41,CHOP780204,"Normalized frequency of N-terminal helix (Chou-Fasman, 1978b)",40
+prop_325,325,RICJ880104,"Relative preference value at N1 (Richardson-Richardson, 1988)",324
+prop_455,455,KOEP990102,"Beta-sheet propensity derived from designed sequences (Koehl-Levitt, 1999)",454
+prop_187,187,NAGK730102,"Normalized frequency of bata-structure (Nagano, 1973)",186
+prop_259,259,QIAN880102,"Weights for alpha-helix at the window position of -5 (Qian-Sejnowski, 1988)",258
+prop_196,196,NAKH900108,"Normalized composition from fungi and plant (Nakashima et al., 1990)",195
+prop_454,454,KOEP990101,"Alpha-helix propensity derived from designed sequences (Koehl-Levitt, 1999)",453
+prop_208,208,NAKH920107,"AA composition of EXT of multi-spanning proteins (Nakashima-Nishikawa, 1992)",207
+prop_397,397,ZASB820101,"Dependence of partition coefficient on ionic strength (Zaslavsky et al.,",396
+prop_218,218,OOBM850101,"Optimized beta-structure-coil equilibrium constant (Oobatake et al., 1985)",217
+prop_199,199,NAKH900111,"Transmembrane regions of non-mt-proteins (Nakashima et al., 1990)",198
+prop_488,488,SUYM030101,"Linker propensity index (Suyama-Ohara, 2003)",487
+prop_497,497,GEOR030107,Linker propensity from long dataset (linker length is greater than 14,496
+prop_376,376,VASM830101,"Relative population of conformational state A (Vasquez et al., 1983)",375
+prop_396,396,YUTK870104,"Activation Gibbs energy of unfolding, pH9.0 (Yutani et al., 1987)",395
+prop_235,235,PALJ810113,"Normalized frequency of turn in all-alpha class (Palau et al., 1981)",234
+prop_428,428,VINM940104,Normalized flexibility parameters (B-values) for each residue surrounded by,427
+prop_301,301,RACS820102,"Average relative fractional occurrence in AR(i) (Rackovsky-Scheraga, 1982)",300
+prop_391,391,WOLS870102,"Principal property value z2 (Wold et al., 1987)",390
+prop_197,197,NAKH900109,"AA composition of membrane proteins (Nakashima et al., 1990)",196
+prop_306,306,RACS820107,"Average relative fractional occurrence in A0(i-1) (Rackovsky-Scheraga, 1982)",305
+prop_369,369,TANS770104,"Normalized frequency of chain reversal R (Tanaka-Scheraga, 1977)",368
+prop_300,300,RACS820101,"Average relative fractional occurrence in A0(i) (Rackovsky-Scheraga, 1982)",299
+prop_364,364,SUEM840102,"Zimm-Bragg parameter sigma x 1.0E4 (Sueki et al., 1984)",363
+prop_52,52,CHOP780215,"Frequency of the 4th residue in turn (Chou-Fasman, 1978b)",51
+prop_357,357,ROSM880103,"Loss of Side chain hydropathy by helix formation (Roseman, 1988)",356
+prop_244,244,PONP800104,"Surrounding hydrophobicity in alpha-helix (Ponnuswamy et al., 1980)",243
+prop_451,451,NADH010106,Hydropathy scale based on self-information values in the two-state model (36%,450
+prop_21,21,CHAM810101,"Steric parameter (Charton, 1981)",20
+prop_229,229,PALJ810107,"Normalized frequency of alpha-helix in all-alpha class (Palau et al., 1981)",228
+prop_207,207,NAKH920106,"AA composition of CYT of multi-spanning proteins (Nakashima-Nishikawa, 1992)",206
+prop_293,293,QIAN880136,"Weights for coil at the window position of 3 (Qian-Sejnowski, 1988)",292
+prop_330,330,RICJ880109,"Relative preference value at Mid (Richardson-Richardson, 1988)",329
+prop_311,311,RACS820112,"Average relative fractional occurrence in ER(i-1) (Rackovsky-Scheraga, 1982)",310
+prop_285,285,QIAN880128,"Weights for coil at the window position of -5 (Qian-Sejnowski, 1988)",284
+prop_469,469,FUKS010109,Entire chain composition of amino acids in intracellular proteins of,468
+prop_421,421,AURR980119,"Normalized positional residue frequency at helix termini C""' (Aurora-Rose,",420
+prop_411,411,AURR980109,"Normalized positional residue frequency at helix termini N4 (Aurora-Rose,",410
+prop_450,450,NADH010105,Hydropathy scale based on self-information values in the two-state model (25%,449
+prop_481,481,WILM950104,"Hydrophobicity coefficient in RP-HPLC, C18 with 0.1%TFA/2-PrOH/MeCN/H2O",480
+prop_156,156,LEVM760104,"Side chain torsion angle phi(AAAR) (Levitt, 1976)",155
+prop_107,107,GEIM800111,"Aperiodic indices for alpha/beta-proteins (Geisow-Roberts, 1980)",106
+prop_18,18,BUNA790103,"Spin-spin coupling constants 3JHalpha-NH (Bundi-Wuthrich, 1979)",17
+prop_302,302,RACS820103,"Average relative fractional occurrence in AL(i) (Rackovsky-Scheraga, 1982)",301
+prop_310,310,RACS820111,"Average relative fractional occurrence in E0(i-1) (Rackovsky-Scheraga, 1982)",309
+prop_8,8,BHAR880101,"Average flexibility indices (Bhaskaran-Ponnuswamy, 1988)",7
+prop_51,51,CHOP780214,"Frequency of the 3rd residue in turn (Chou-Fasman, 1978b)",50
+prop_506,506,DIGM050101,"Hydrostatic pressure asymmetry index, PAI (Di Giulio, 2005)",505
+prop_491,491,GEOR030101,"Linker propensity from all dataset (George-Heringa, 2003)",490
+prop_75,75,FASG760104,"pK-N (Fasman, 1976)",74
+prop_479,479,WILM950102,"Hydrophobicity coefficient in RP-HPLC, C8 with 0.1%TFA/MeCN/H2O (Wilce et al.",478
+prop_419,419,AURR980117,"Normalized positional residue frequency at helix termini C' (Aurora-Rose,",418
+prop_278,278,QIAN880121,"Weights for beta-sheet at the window position of 1 (Qian-Sejnowski, 1988)",277
+prop_165,165,LEVM780106,"Normalized frequency of reverse turn, unweighted (Levitt, 1978)",164
+prop_312,312,RACS820113,"Value of theta(i) (Rackovsky-Scheraga, 1982)",311
+prop_284,284,QIAN880127,"Weights for coil at the window position of -6 (Qian-Sejnowski, 1988)",283
+prop_123,123,ISOY800105,"Normalized relative frequency of bend S (Isogai et al., 1980)",122
+prop_69,69,EISD860101,"Solvation free energy (Eisenberg-McLachlan, 1986)",68
+prop_492,492,GEOR030102,"Linker propensity from 1-linker dataset (George-Heringa, 2003)",491
+prop_422,422,AURR980120,"Normalized positional residue frequency at helix termini C4' (Aurora-Rose,",421
+prop_461,461,FUKS010101,Surface composition of amino acids in intracellular proteins of thermophiles,460
+prop_20,20,BURA740102,"Normalized frequency of extended structure (Burgess et al., 1974)",19
+prop_174,174,MAXF760104,"Normalized frequency of left-handed alpha-helix (Maxfield-Scheraga, 1976)",173
+prop_281,281,QIAN880124,"Weights for beta-sheet at the window position of 4 (Qian-Sejnowski, 1988)",280
+prop_282,282,QIAN880125,"Weights for beta-sheet at the window position of 5 (Qian-Sejnowski, 1988)",281
+prop_175,175,MAXF760105,"Normalized frequency of zeta L (Maxfield-Scheraga, 1976)",174
+prop_120,120,ISOY800102,"Normalized relative frequency of extended structure (Isogai et al., 1980)",119
+prop_194,194,NAKH900106,"Normalized composition from animal (Nakashima et al., 1990)",193
+prop_418,418,AURR980116,"Normalized positional residue frequency at helix termini Cc (Aurora-Rose,",417
+prop_191,191,NAKH900103,"AA composition of mt-proteins (Nakashima et al., 1990)",190
+prop_345,345,ROBB760107,"Information measure for extended without H-bond (Robson-Suzuki, 1976)",344
+prop_404,404,AURR980102,"Normalized positional residue frequency at helix termini N""' (Aurora-Rose,",403
+prop_220,220,OOBM850103,"Optimized transfer energy parameter (Oobatake et al., 1985)",219
+prop_125,125,ISOY800107,"Normalized relative frequency of double bend (Isogai et al., 1980)",124
+prop_401,401,ZIMJ680104,"Isoelectric point (Zimmerman et al., 1968)",400
+prop_280,280,QIAN880123,"Weights for beta-sheet at the window position of 3 (Qian-Sejnowski, 1988)",279
+prop_126,126,ISOY800108,"Normalized relative frequency of coil (Isogai et al., 1980)",125
+prop_251,251,PRAM820103,"Correlation coefficient in regression analysis (Prabhakaran-Ponnuswamy, 1982)",250
+prop_170,170,MANP780101,"Average surrounding hydrophobicity (Manavalan-Ponnuswamy, 1978)",169
+prop_377,377,VASM830102,"Relative population of conformational state C (Vasquez et al., 1983)",376
+prop_272,272,QIAN880115,"Weights for beta-sheet at the window position of -5 (Qian-Sejnowski, 1988)",271
+prop_2,2,ARGP820101,"Hydrophobicity index (Argos et al., 1982)",1
+prop_499,499,GEOR030109,Linker propensity from non-helical (annotated by DSSP) dataset,498
+prop_173,173,MAXF760103,"Normalized frequency of zeta R (Maxfield-Scheraga, 1976)",172
+prop_203,203,NAKH920102,"AA composition of CYT2 of single-spanning proteins (Nakashima-Nishikawa,",202
+prop_317,317,RADA880104,"Transfer free energy from chx to oct (Radzicka-Wolfenden, 1988)",316
+prop_368,368,TANS770103,"Normalized frequency of extended structure (Tanaka-Scheraga, 1977)",367
+prop_193,193,NAKH900105,"AA composition of mt-proteins from animal (Nakashima et al., 1990)",192
+prop_392,392,WOLS870103,"Principal property value z3 (Wold et al., 1987)",391
+prop_553,553,KARS160122,Weighted second smallest eigenvalue of the weighted Laplacian matrix,552
+prop_17,17,BUNA790102,"alpha-CH chemical shifts (Bundi-Wuthrich, 1979)",16
+prop_270,270,QIAN880113,"Weights for alpha-helix at the window position of 6 (Qian-Sejnowski, 1988)",269
+prop_43,43,CHOP780206,"Normalized frequency of N-terminal non helical region (Chou-Fasman, 1978b)",42
+prop_56,56,CIDH920103,"Normalized hydrophobicity scales for alpha+beta-proteins (Cid et al., 1992)",55
+prop_379,379,VELV850101,"Electron-ion interaction potential (Veljkovic et al., 1985)",378
+prop_144,144,KARP850103,"Flexibility parameter for two rigid neighbors (Karplus-Schulz, 1985)",143
+prop_405,405,AURR980103,"Normalized positional residue frequency at helix termini N"" (Aurora-Rose,",404
+prop_322,322,RICJ880101,"Relative preference value at N"" (Richardson-Richardson, 1988)",321
+prop_494,494,GEOR030104,"Linker propensity from 3-linker dataset (George-Heringa, 2003)",493
+prop_549,549,KARS160118,Average weighted atomic number or degree based on atomic number in the graph,548
+prop_408,408,AURR980106,"Normalized positional residue frequency at helix termini N1 (Aurora-Rose,",407
+prop_50,50,CHOP780213,"Frequency of the 2nd residue in turn (Chou-Fasman, 1978b)",49
+prop_326,326,RICJ880105,"Relative preference value at N2 (Richardson-Richardson, 1988)",325
+prop_413,413,AURR980111,"Normalized positional residue frequency at helix termini C5 (Aurora-Rose,",412
+prop_22,22,CHAM820101,"Polarizability parameter (Charton-Charton, 1982)",21
+prop_45,45,CHOP780208,"Normalized frequency of N-terminal beta-sheet (Chou-Fasman, 1978b)",44
+prop_493,493,GEOR030103,"Linker propensity from 2-linker dataset (George-Heringa, 2003)",492
+prop_269,269,QIAN880112,"Weights for alpha-helix at the window position of 5 (Qian-Sejnowski, 1988)",268
+prop_133,133,JOND750102,"pK (-COOH) (Jones, 1975)",132
+prop_274,274,QIAN880117,"Weights for beta-sheet at the window position of -3 (Qian-Sejnowski, 1988)",273
+prop_478,478,WILM950101,"Hydrophobicity coefficient in RP-HPLC, C18 with 0.1%TFA/MeCN/H2O (Wilce et",477
+prop_155,155,LEVM760103,"Side chain angle theta(AAR) (Levitt, 1976)",154
+prop_10,10,BIOV880101,"Information value for accessibility; average fraction 35% (Biou et al., 1988)",9
+prop_286,286,QIAN880129,"Weights for coil at the window position of -4 (Qian-Sejnowski, 1988)",285
+prop_426,426,VINM940102,Normalized flexibility parameters (B-values) for each residue surrounded by,425
+prop_403,403,AURR980101,"Normalized positional residue frequency at helix termini N4'(Aurora-Rose,",402
+prop_90,90,FAUJ880113,"pK-a(RCOOH) (Fauchere et al., 1988)",89
+prop_9,9,BIGC670101,"Residue volume (Bigelow, 1967)",8
+prop_468,468,FUKS010108,Interior composition of amino acids in nuclear proteins (percent),467
+prop_44,44,CHOP780207,"Normalized frequency of C-terminal non helical region (Chou-Fasman, 1978b)",43
+prop_537,537,KARS160106,"Radius (minimum eccentricity) (Karkbara-Knisley, 2016)",536
+prop_233,233,PALJ810111,"Normalized frequency of beta-sheet in alpha+beta class (Palau et al., 1981)",232
+prop_297,297,RACS770101,"Average reduced distance for C-alpha (Rackovsky-Scheraga, 1977)",296
+prop_234,234,PALJ810112,"Normalized frequency of beta-sheet in alpha/beta class (Palau et al., 1981)",233
+prop_361,361,SNEP660103,"Principal component III (Sneath, 1966)",360
+prop_23,23,CHAM820102,"Free energy of solution in water, kcal/mole (Charton-Charton, 1982)",22
+prop_83,83,FAUJ880106,"STERIMOL maximum width of the side chain (Fauchere et al., 1988)",82
+prop_552,552,KARS160121,Weighted average eigenvalue based on the atomic numbers,551
+prop_217,217,OOBM770105,"Short and medium range non-bonded energy per residue (Oobatake-Ooi, 1977)",216
+prop_543,543,KARS160112,Second smallest eigenvalue of the Laplacian matrix of the graph,542
+prop_276,276,QIAN880119,"Weights for beta-sheet at the window position of -1 (Qian-Sejnowski, 1988)",275
+prop_184,184,MEIH800103,"Average side chain orientation angle (Meirovitch et al., 1980)",183
+prop_480,480,WILM950103,"Hydrophobicity coefficient in RP-HPLC, C4 with 0.1%TFA/MeCN/H2O (Wilce et al.",479
+prop_216,216,OOBM770104,"Average non-bonded energy per residue (Oobatake-Ooi, 1977)",215
+prop_189,189,NAKH900101,"AA composition of total proteins (Nakashima et al., 1990)",188
+prop_55,55,CIDH920102,"Normalized hydrophobicity scales for beta-proteins (Cid et al., 1992)",54
+prop_84,84,FAUJ880107,"N.m.r. chemical shift of alpha-carbon (Fauchere et al., 1988)",83
+prop_407,407,AURR980105,"Normalized positional residue frequency at helix termini Nc (Aurora-Rose,",406
+prop_100,100,GEIM800104,"Alpha-helix indices for alpha/beta-proteins (Geisow-Roberts, 1980)",99
+prop_467,467,FUKS010107,Interior composition of amino acids in extracellular proteins of mesophiles,466
+prop_383,383,WEBA780101,"RF value in high salt chromatography (Weber-Lacey, 1978)",382
+prop_420,420,AURR980118,"Normalized positional residue frequency at helix termini C"" (Aurora-Rose,",419
+prop_315,315,RADA880102,"Transfer free energy from oct to wat (Radzicka-Wolfenden, 1988)",314
+prop_445,445,FODM020101,"Propensity of amino acids within pi-helices (Fodje-Al-Karadaghi, 2002)",444
+prop_76,76,FASG760105,"pK-C (Fasman, 1976)",75
+prop_98,98,GEIM800102,"Alpha-helix indices for alpha-proteins (Geisow-Roberts, 1980)",97
+prop_47,47,CHOP780210,"Normalized frequency of N-terminal non beta region (Chou-Fasman, 1978b)",46
+prop_190,190,NAKH900102,"SD of AA composition of total proteins (Nakashima et al., 1990)",189
+prop_303,303,RACS820104,"Average relative fractional occurrence in EL(i) (Rackovsky-Scheraga, 1982)",302
+prop_268,268,QIAN880111,"Weights for alpha-helix at the window position of 4 (Qian-Sejnowski, 1988)",267
+prop_87,87,FAUJ880110,"Number of full nonbonding orbitals (Fauchere et al., 1988)",86
+prop_117,117,HUTJ700102,"Absolute entropy (Hutchens, 1970)",116
+prop_352,352,ROBB790101,"Hydration free energy (Robson-Osguthorpe, 1979)",351
+prop_230,230,PALJ810108,"Normalized frequency of alpha-helix in alpha+beta class (Palau et al., 1981)",229
+prop_439,439,PARS000102,p-Values of thermophilic proteins based on the distributions of B values,438
+prop_96,96,GARJ730101,"Partition coefficient (Garel et al., 1973)",95
+prop_113,113,GUYH850101,"Partition energy (Guy, 1985)",112
+prop_260,260,QIAN880103,"Weights for alpha-helix at the window position of -4 (Qian-Sejnowski, 1988)",259
+prop_423,423,ONEK900101,"Delta G values for the peptides extrapolated to 0 M urea (O'Neil-DeGrado,",422
+prop_135,135,JOND920102,"Relative mutability (Jones et al., 1992)",134
+prop_232,232,PALJ810110,"Normalized frequency of beta-sheet in all-beta class (Palau et al., 1981)",231
+prop_161,161,LEVM780102,"Normalized frequency of beta-sheet, with weights (Levitt, 1978)",160
+prop_398,398,ZIMJ680101,"Hydrophobicity (Zimmerman et al., 1968)",397
+prop_347,347,ROBB760109,"Information measure for N-terminal turn (Robson-Suzuki, 1976)",346
+prop_424,424,ONEK900102,"Helix formation parameters (delta delta G) (O'Neil-DeGrado, 1990)",423
+prop_60,60,CRAJ730101,"Normalized frequency of middle helix (Crawford et al., 1973)",59
+prop_178,178,MEEJ800101,"Retention coefficient in HPLC, pH7.4 (Meek, 1980)",177
+prop_551,551,KARS160120,Weighted minimum eigenvalue based on the atomic numbers,550
+prop_89,89,FAUJ880112,"Negative charge (Fauchere et al., 1988)",88
+prop_433,433,MUNV940105,"Free energy in beta-strand region (Munoz-Serrano, 1994)",432
+prop_496,496,GEOR030106,Linker propensity from medium dataset (linker length is between six and 14,495
+prop_148,148,KRIW790101,"Side chain interaction parameter (Krigbaum-Komoriya, 1979)",147
+prop_35,35,CHOC760103,"Proportion of residues 95% buried (Chothia, 1976)",34
+prop_200,200,NAKH900112,"Transmembrane regions of mt-proteins (Nakashima et al., 1990)",199
+prop_340,340,ROBB760102,"Information measure for N-terminal helix (Robson-Suzuki, 1976)",339
+prop_452,452,NADH010107,Hydropathy scale based on self-information values in the two-state model (50%,451
+prop_145,145,KHAG800101,"The Kerr-constant increments (Khanarian-Moore, 1980)",144
+prop_93,93,FINA910102,"Helix initiation parameter at posision i,i+1,i+2 (Finkelstein et al., 1991)",92
+prop_279,279,QIAN880122,"Weights for beta-sheet at the window position of 2 (Qian-Sejnowski, 1988)",278
+prop_94,94,FINA910103,"Helix termination parameter at posision j-2,j-1,j (Finkelstein et al., 1991)",93
+prop_249,249,PRAM820101,"Intercept in regression analysis (Prabhakaran-Ponnuswamy, 1982)",248
+prop_154,154,LEVM760102,"Distance between C-alpha and centroid of side chain (Levitt, 1976)",153
+prop_309,309,RACS820110,"Average relative fractional occurrence in EL(i-1) (Rackovsky-Scheraga, 1982)",308
+prop_288,288,QIAN880131,"Weights for coil at the window position of -2 (Qian-Sejnowski, 1988)",287
+prop_237,237,PALJ810115,"Normalized frequency of turn in alpha+beta class (Palau et al., 1981)",236
+prop_350,350,ROBB760112,"Information measure for coil (Robson-Suzuki, 1976)",349
+prop_545,545,KARS160114,Average weighted eccentricity based on the the atomic number,544
+prop_81,81,FAUJ880104,"STERIMOL length of the side chain (Fauchere et al., 1988)",80
+prop_342,342,ROBB760104,"Information measure for C-terminal helix (Robson-Suzuki, 1976)",341
+prop_70,70,EISD860102,"Atom-based hydrophobic moment (Eisenberg-McLachlan, 1986)",69
+prop_245,245,PONP800105,"Surrounding hydrophobicity in beta-sheet (Ponnuswamy et al., 1980)",244
+prop_188,188,NAGK730103,"Normalized frequency of coil (Nagano, 1973)",187
+prop_147,147,KRIW710101,"Side chain interaction parameter (Krigbaum-Rubin, 1971)",146
+prop_336,336,RICJ880115,"Relative preference value at C-cap (Richardson-Richardson, 1988)",335
+prop_440,440,KUMS000101,Distribution of amino acid residues in the 18 non-redundant families of,439
+prop_221,221,OOBM850104,"Optimized average non-bonded energy per atom (Oobatake et al., 1985)",220
+prop_337,337,RICJ880116,"Relative preference value at C' (Richardson-Richardson, 1988)",336
+prop_263,263,QIAN880106,"Weights for alpha-helix at the window position of -1 (Qian-Sejnowski, 1988)",262
+prop_262,262,QIAN880105,"Weights for alpha-helix at the window position of -2 (Qian-Sejnowski, 1988)",261
+prop_13,13,BROC820102,"Retention coefficient in HFBA (Browne et al., 1982)",12
+prop_71,71,EISD860103,"Direction of hydrophobic moment (Eisenberg-McLachlan, 1986)",70
+prop_168,168,LIFS790102,"Conformational preference for parallel beta-strands (Lifson-Sander, 1979)",167
+prop_181,181,MEEJ810102,"Retention coefficient in NaH2PO4 (Meek-Rossetti, 1981)",180
+prop_4,4,ARGP820103,"Membrane-buried preference parameters (Argos et al., 1982)",3
+prop_62,62,CRAJ730103,"Normalized frequency of turn (Crawford et al., 1973)",61
+prop_201,201,NAKH900113,"Ratio of average and computed composition (Nakashima et al., 1990)",200
+prop_385,385,WERD780102,"Free energy change of epsilon(i) to epsilon(ex) (Wertz-Scheraga, 1978)",384
+prop_541,541,KARS160110,Minimum eigenvalue of the weighted Laplacian matrix of the graph,540
+prop_177,177,MCMT640101,"Refractivity (McMeekin et al., 1964), Cited by Jones (1975)",176
+prop_460,460,CEDJ970105,"Composition of amino acids in nuclear proteins (percent) (Cedano et al.,",459
+prop_328,328,RICJ880107,"Relative preference value at N4 (Richardson-Richardson, 1988)",327
+prop_162,162,LEVM780103,"Normalized frequency of reverse turn, with weights (Levitt, 1978)",161
+prop_327,327,RICJ880106,"Relative preference value at N3 (Richardson-Richardson, 1988)",326
+prop_214,214,OOBM770102,"Short and medium range non-bonded energy per atom (Oobatake-Ooi, 1977)",213
+prop_206,206,NAKH920105,"AA composition of MEM of single-spanning proteins (Nakashima-Nishikawa, 1992)",205
+prop_49,49,CHOP780212,"Frequency of the 1st residue in turn (Chou-Fasman, 1978b)",48
+prop_247,247,PONP800107,"Accessibility reduction ratio (Ponnuswamy et al., 1980)",246
+prop_134,134,JOND920101,"Relative frequency of occurrence (Jones et al., 1992)",133
+prop_399,399,ZIMJ680102,"Bulkiness (Zimmerman et al., 1968)",398
+prop_495,495,GEOR030105,Linker propensity from small dataset (linker length is less than six,494
+prop_37,37,CHOP780101,"Normalized frequency of beta-turn (Chou-Fasman, 1978a)",36
+prop_341,341,ROBB760103,"Information measure for middle helix (Robson-Suzuki, 1976)",340
+prop_102,102,GEIM800106,"Beta-strand indices for beta-proteins (Geisow-Roberts, 1980)",101
+prop_542,542,KARS160111,Average eigenvalue of the Laplacian matrix of the the graph,541
+prop_444,444,TAKK010101,"Side-chain contribution to protein stability (kJ/mol) (Takano-Yutani, 2001)",443
+prop_30,30,CHAM830107,"A parameter of charge transfer capability (Charton-Charton, 1983)",29
+prop_360,360,SNEP660102,"Principal component II (Sneath, 1966)",359
+prop_112,112,GRAR740103,"Volume (Grantham, 1974)",111
+prop_316,316,RADA880103,"Transfer free energy from vap to chx (Radzicka-Wolfenden, 1988)",315
+prop_143,143,KARP850102,"Flexibility parameter for one rigid neighbor (Karplus-Schulz, 1985)",142
+prop_95,95,FINA910104,"Helix termination parameter at posision j+1 (Finkelstein et al., 1991)",94
+prop_387,387,WERD780104,"Free energy change of epsilon(i) to alpha(Rh) (Wertz-Scheraga, 1978)",386
+prop_474,474,TSAJ990101,"Volumes including the crystallographic waters using the ProtOr (Tsai et al.,",473
+prop_42,42,CHOP780205,"Normalized frequency of C-terminal helix (Chou-Fasman, 1978b)",41
+prop_283,283,QIAN880126,"Weights for beta-sheet at the window position of 6 (Qian-Sejnowski, 1988)",282
+prop_15,15,BULH740102,"Apparent partial specific volume (Bull-Breese, 1974)",14
+prop_14,14,BULH740101,"Transfer free energy to surface (Bull-Breese, 1974)",13
+prop_202,202,NAKH920101,"AA composition of CYT of single-spanning proteins (Nakashima-Nishikawa, 1992)",201
+prop_449,449,NADH010104,Hydropathy scale based on self-information values in the two-state model (20%,448
+prop_373,373,TANS770108,"Normalized frequency of zeta R (Tanaka-Scheraga, 1977)",372
+prop_211,211,NISK860101,"14 A contact number (Nishikawa-Ooi, 1986)",210
+prop_19,19,BURA740101,"Normalized frequency of alpha-helix (Burgess et al., 1974)",18
+prop_318,318,RADA880105,"Transfer free energy from vap to oct (Radzicka-Wolfenden, 1988)",317
+prop_402,402,ZIMJ680105,"RF rank (Zimmerman et al., 1968)",401
